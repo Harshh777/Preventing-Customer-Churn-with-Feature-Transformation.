@@ -24,6 +24,14 @@ Categorical variables are encoded using one-hot encoding.
 
 ---
 
+## Tools & Libraries
+- Python
+- pandas, numpy
+- matplotlib, seaborn
+- scikit-learn
+
+---
+
 ## Feature Engineering
 The following engineered features were created to improve predictive power:
 
@@ -78,14 +86,6 @@ All metrics were computed on the held-out test set.
 ## Results
 A consolidated comparison table and bar chart were used to analyze model performance across metrics.  
 This allowed clear identification of models that perform well on churn prediction using engineered features.
-
----
-
-## Tools & Libraries
-- Python
-- pandas, numpy
-- matplotlib, seaborn
-- scikit-learn
 
 ---
 
